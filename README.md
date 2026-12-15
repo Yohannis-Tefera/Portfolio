@@ -45,7 +45,7 @@ I enjoy turning business challenges into practical technology solutions. My goal
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,git,github,azure,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,git,github,vscode" />
 </p>
 
 <p align="center">
