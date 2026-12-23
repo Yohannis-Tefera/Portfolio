@@ -60,6 +60,8 @@ I enjoy turning business challenges into practical technology solutions. My goal
 
 ### ☁️ Enterprise Workforce Management System Using Salesforce 
  Build an Employee Management System in Salesforce to manage employee information, onboarding activities, leave requests and HR reporting. 
+ [View Project](YOUR_NURU_JAMII_REPOSITORY_URL)
+ 
 ### ☁️ Salesforce Real Estate CRM
 A Salesforce CRM solution for managing property opportunities, site visits, and customer feedback.
 
