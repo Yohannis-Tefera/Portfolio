@@ -58,6 +58,8 @@ I enjoy turning business challenges into practical technology solutions. My goal
 
 ## 📂 Featured Projects
 
+### ☁️ Enterprise Workforce Management System Using Salesforce 
+ Build an Employee Management System in Salesforce to manage employee information, onboarding activities, leave requests and HR reporting. 
 ### ☁️ Salesforce Real Estate CRM
 A Salesforce CRM solution for managing property opportunities, site visits, and customer feedback.
 
